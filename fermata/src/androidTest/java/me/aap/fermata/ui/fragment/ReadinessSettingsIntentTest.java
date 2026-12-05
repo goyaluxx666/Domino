@@ -15,7 +15,7 @@ import me.aap.fermata.ui.control.PhoneReadiness.Action;
 
 @RunWith(AndroidJUnit4.class)
 public class ReadinessSettingsIntentTest {
-	private static final String PACKAGE = "me.app.fermataX.p0test";
+	private static final String PACKAGE = "io.github.goyaluxx666.domino.p0test";
 
 	@Test
 	public void noActionDoesNotCreateAnIntent() {

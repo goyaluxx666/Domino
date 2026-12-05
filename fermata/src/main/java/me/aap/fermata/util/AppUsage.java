@@ -9,7 +9,7 @@ import androidx.annotation.NonNull;
 import me.aap.fermata.auto.AutomotiveConnectionState;
 
 /**
- * Whether Mola is being used right now: a phone screen is visible or the car is connected.
+ * Whether Domino is being used right now: a phone screen is visible or the car is connected.
  * Background data refresh waits until this is true.
  */
 public final class AppUsage {

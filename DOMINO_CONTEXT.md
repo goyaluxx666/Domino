@@ -38,7 +38,9 @@ Kredi tasarrufu için: basit işlerde 137.666 gerekmez, düşük efor yeter.
 
 ## Plan (sıra)
 1. [YAPILDI] GitHub hesabı, Domino deposu, Mola 2.2.2 kopyası, Claude GitHub App izni.
-2. Kimlik: uygulama adı Domino, paket adı temizliği, "Mola" yazıları, kendi imza anahtarı.
+2. [KODDA YAPILDI, CI doğrulaması bekliyor] Kimlik: ad Domino, paket io.github.goyaluxx666.domino.auto,
+   güncelleyici bu depoya bakıyor, yeni imza anahtarı (depoda DEĞİL; GitHub secret
+   FERMATAX_DEBUG_KEYSTORE_BASE64). Kalan: simge/görseller hâlâ eski.
 3. Temizlik/boyut: ölü modüller, ABI bölme, TV listesi bağımlılığı, testler.
 4. Yeni özellikler: borsa ekranı (piyasalar kullanıcıya sorulacak: BIST, DAX/Xetra, NASDAQ,
    kripto?), bilgisayara uzak masaüstü (kullanıcıya sorulacak: PC'ye bağlanma mı, telefon

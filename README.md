@@ -1,3 +1,11 @@
+# Domino
+
+Domino, Mola 2.2.2'nin (moris545454/araba-, commit d27cfec; Andrey Pavlenko'nun Fermata projesinden türemiş) 2026-12-05 tarihinden itibaren değiştirilen sürümüdür. Lisans: GPL-3.0 (`LICENSE`).
+
+Aşağıdaki metin kaynak projeden kalmadır.
+
+---
+
 # Mola
 
 _Eski adı: Dem TV._

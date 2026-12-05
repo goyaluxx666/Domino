@@ -18,7 +18,7 @@ metadata = {
     'distribution': 'repository-lfs' if len(sys.argv) == 4 and sys.argv[3] == 'repository-lfs' else 'release',
     'versionCode': code,
     'versionName': version,
-    'packageId': 'me.app.fermataX.auto.debug',
+    'packageId': 'io.github.goyaluxx666.domino.auto',
     'minSdkVersion': int(re.search(r'sdkMin = "(\d+)"', versions).group(1)),
     'apkAsset': 'FermataX-yeni-arayuz-debug.apk',
     'sha256': checksum,

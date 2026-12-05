@@ -34,7 +34,7 @@ public class FermataContentProviderSecurityTest {
 	@Test
 	public void legacyEncodedSourcesCannotBecomeProviderPaths() {
 		String[] dangerousSources = {
-				"file:///data/user/0/me.app.fermataX.auto/shared_prefs/fermata.xml",
+				"file:///data/user/0/io.github.goyaluxx666.domino.auto/shared_prefs/fermata.xml",
 				"content://settings/secure",
 				"http://127.0.0.1:8080/admin",
 				"https://169.254.169.254/latest/meta-data"

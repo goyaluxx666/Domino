@@ -1,6 +1,6 @@
 if (gradle.ext.enableGoogleServices) apply plugin: 'com.google.gms.google-services'
 
-def defaultApplicationId = 'me.app.fermataX'
+def defaultApplicationId = 'io.github.goyaluxx666.domino'
 def configuredApplicationId = project.getProperties().getOrDefault('APP_ID', defaultApplicationId)
 def configuredAutoIdSuffix = project.getProperties().getOrDefault('APP_ID_SFX', '')
 def expectedAutoReleaseApplicationId = configuredApplicationId + '.auto' + configuredAutoIdSuffix
@@ -59,7 +59,6 @@ android {
         debug {
             // Preserve the installed package/signature while shipping a non-debuggable APK.
             debuggable false
-            applicationIdSuffix '.debug'
             resValue "string", "app_name_auto", "@string/app_name_auto_debug"
             resValue "string", "app_name_mobile", "@string/app_name_mobile_debug"
             resValue "string", "media_service_name_auto", "@string/media_service_name_auto_debug"

@@ -124,7 +124,7 @@ public final class WelcomeGreeting {
 				@Override public void onError(String id) { main.post(finish); }
 			});
 			if (audio != null) audio.requestAudioFocus(focus);
-			if (tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, "mola-welcome") != TextToSpeech.SUCCESS)
+			if (tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, "domino-welcome") != TextToSpeech.SUCCESS)
 				finish.run();
 		}));
 		main.postDelayed(finish, GIVE_UP_MS);

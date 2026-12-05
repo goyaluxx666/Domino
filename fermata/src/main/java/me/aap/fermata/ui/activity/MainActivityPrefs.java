@@ -249,7 +249,7 @@ public interface MainActivityPrefs
 	}
 
 	default boolean getVoiceControlEnabledPref() {
-        // The minimal Mola build does not request microphone access.
+        // The minimal Domino build does not request microphone access.
         return false;
 	}
 
