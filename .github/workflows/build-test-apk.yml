@@ -7,7 +7,7 @@ name: Build test APK
 
 on:
   push:
-    branches: [feature/tv-user-playlists]
+    branches: [kimlik-domino]
   workflow_dispatch:
 
 permissions:
